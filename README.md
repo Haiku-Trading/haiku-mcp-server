@@ -4,6 +4,8 @@ An MCP (Model Context Protocol) server that enables AI agents to execute blockch
 
 [![npm version](https://badge.fury.io/js/haiku-mcp-server.svg)](https://www.npmjs.com/package/haiku-mcp-server)
 [![GitHub](https://img.shields.io/badge/GitHub-Haiku--Trading%2Fhaiku--mcp--server-blue)](https://github.com/Haiku-Trading/haiku-mcp-server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-haiku-trading-haiku-mcp-server-6d9076e7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-haiku-trading-haiku-mcp-server-6d9076e7)
+
 
 ## Features
 
